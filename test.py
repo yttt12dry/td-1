@@ -1,6 +1,7 @@
-a=20
-b=6
-print("la somme est : ",a+b)
-print("la soustraction est : ",a-b)
-print("la multiplication est : ",a*b)
-print("la division est : ",a/b)
+c=int(input("Entrez un entier : "))
+x=1
+while c!=2000:
+    c=int(input("Entrez un entier : "))
+    x=x+1
+    if x==2:
+        break
